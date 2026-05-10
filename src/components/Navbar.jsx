@@ -7,7 +7,7 @@ export const Navbar = () => {
             <img src="/logo.svg" alt="Apple logo" />
 
            <ul>
-             {navLinks.map(({label} )=>{
+             {navLinks.map(({label}  )=>{
                 return(
                     <li key={label}>
                         <a href={label}>{label}</a></li>
